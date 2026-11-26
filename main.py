@@ -19,7 +19,7 @@ CONTROLS = {
 def main() -> None:
     game_map = Map(height=10, width=20, map_file=map_file)
     player = Player(1, 1)
-    enemy = Enemy(5, 5)
+    enemy = Enemy(5, 6)
     game_map.add_entity(player)
     game_map.add_entity(enemy)
     error_id = 0
@@ -55,7 +55,6 @@ def main() -> None:
         command = input("> ").strip().lower()
 
         if command in ("q", "quit"):
-            print("Goodbye!")
             break
 
         if command in ("e", "interact"):

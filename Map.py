@@ -11,14 +11,14 @@ class Map:
         ]
         self.entities = []
 
-    def is_walkable(self, x: int, y: int):
+    def is_walkable(self, x, y):
         return (
             0 <= x < self.width
             and 0 <= y < self.height
             and self.tiles[y][x] == "."
         )
 
-    def can_move(self, entity, x: int, y: int):
+    def can_move(self, entity, x, y):
         if not self.is_walkable(x, y):
             return False
 
