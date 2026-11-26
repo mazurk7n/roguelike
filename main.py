@@ -35,6 +35,8 @@ def main() -> None:
         test += 1
         if test == 3:
             game_map.add_entity(test_entity)
+        if test == 6:
+            game_map.remove_entity(test_entity)
         os.system('cls' if os.name == 'nt' else 'clear') # clearing the terminal on every loop
         print(game_map.render())
         
