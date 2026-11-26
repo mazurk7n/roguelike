@@ -16,7 +16,7 @@ class Entity:
         self.walkable = walkable
         self.interactable = interactable
 
-    def move(self, dx: int, dy: int, game_map):
+    def move(self, dx, dy, game_map):
         new_x = self.x + dx
         new_y = self.y + dy
 
@@ -32,12 +32,12 @@ class Entity:
 
 
 class Player(Entity):
-    def __init__(self, x: int, y: int):
+    def __init__(self, x, y):
         super().__init__(x, y, "@")
 
 
 class Enemy(Entity):
-    def __init__(self, x: int, y: int):
+    def __init__(self, x, y):
         super().__init__(x, y, "Y", interactable=True)
 
     def interact(self, other):

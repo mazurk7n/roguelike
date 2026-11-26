@@ -6,9 +6,9 @@ Prosty roguelike turowy w terminalu, pisany w Pythonie.
 
 **Tytuł roboczy:** *Makai*
 
-**Pitch:** Gracz schodzi po piętrach piekła, zbierając przedmioty, pokonując w walkach turowych przeciwników oraz zmierzając na jego dno.
+**Pitch:** Gracz schodzi po piętrach piekła, zbierając przedmioty, pokonując w walkach turowych przeciwników oraz zmierzając na jego dno. Celem bohatera jest zneutralizowanie uwolnionego z głębin piekła starego demona.
 
-**Platforma:** terminal&#32;
+**Platforma:** terminal
 
 ## 2. Filary i pętla gry
 
@@ -35,6 +35,11 @@ Walka jest turowa i polega na wybieraniu odpowiednich ruchów, aby w jak najkró
 Wróg ginie, gdy jego HP spadnie do zera.
 
 Przedmioty aktywne działają natychmiast, broń i pancerz zwiększają statystyki po założeniu (po jednej sztuce w slocie).
+
+Możliwe do zaimplementowania mechaniki:
+ - konwersacje z demonami, negocjacje 
+ - rekrutacja demonów do drużyny bohatera
+ 
 
 ## 4. Interfejs i sterowanie
 
