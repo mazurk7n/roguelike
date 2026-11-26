@@ -63,7 +63,7 @@ def main() -> None:
                 None,
             )
             if target is None:
-                message = "There is nothing nearby to interact with."
+                message = " "
                 continue
 
             message = target.interact(player)

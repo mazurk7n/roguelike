@@ -43,13 +43,31 @@ Możliwe do zaimplementowania mechaniki:
 
 ## 4. Interfejs i sterowanie
 
-Mapa jest rysowana znakami ASCII. tu do dodania
+Mapa jest rysowana znakami ASCII. 
+Sterowanie polega na kontroli postaci poprzez komendy w terminalu.
+
+| Przycisk | Funkcja |
+| --- | --- |
+| `a` | ruch w lewo |
+| `d` | ruch w prawo |
+| `s` | ruch w dół |
+| `w` | ruch w górę |
+| 'e' | interakcja z pobliskim obiektem |
+| 'b' | walka z pobliskim przeciwnikiem |
+| 'i' | otworzenie menu ekwipunku |
+
+Pomieszczenia są generowane losowo razem z przeciwnikami.
 
 | Znak | Znaczenie |
 | --- | --- |
 | `@` | gracz |
 | `#` | ściana |
 | `.` | podłoga |
+| '+' | drzwi |
+| '*' | przejście w dół |
 | `Y` | demon |
+
+Do dodania większa ilość obiektów.
+
 
 Reszta informacji będzie dodawana na bieżąco z rozwojem projektu.
