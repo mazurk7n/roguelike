@@ -16,7 +16,7 @@ Prosty roguelike turowy w terminalu, pisany w Pythonie.
 
 1. Rozwinięty system walki turowej
 2. Możliwości customizacji buildów postaci w każdym runie
-3. Permadeath
+3. Unikalni przeciwnicy
 
 **Pętla gry:** wejdź na piętro, eksploruj mapę, walcz z demonami, zbierz przedmioty, znajdź zejście w dół aż do ostatniego piętra, w którym znajdzie się ostateczny boss.
 
@@ -30,7 +30,8 @@ Gra bazuje na ruchu turowym.
 
 Gracz i wrogowie mają statystyki, słabości oraz odporności wpływające na walkę.
 
-Walka jest turowa i polega na wybieraniu odpowiednich ruchów, aby w jak najkrótszej ilości tur pokonać przeciwnika. Przeciwnicy również mogą celować w słabości bohatera. Bohater ma w każdym momencie możliwość ucieczki, z szansą na niepowodzenie.
+Walka jest turowa i polega na wybieraniu odpowiednich ruchów, aby w jak najkrótszej ilości tur pokonać przeciwnika. Przeciwnicy również mogą celować w słabości bohatera. Bohater ma w każdym momencie możliwość ucieczki, z szansą na niepowodzenie. 
+W walce zaplanowany jest system buffów oraz debuffów.
 
 Wróg ginie, gdy jego HP spadnie do zera.
 
