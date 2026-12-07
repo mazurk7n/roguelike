@@ -33,6 +33,10 @@ Gracz i wrogowie mają statystyki, słabości oraz odporności wpływające na w
 Walka jest turowa i polega na wybieraniu odpowiednich ruchów, aby w jak najkrótszej ilości tur pokonać przeciwnika. Przeciwnicy również mogą celować w słabości bohatera. Bohater ma w każdym momencie możliwość ucieczki, z szansą na niepowodzenie. 
 W walce zaplanowany jest system buffów oraz debuffów.
 
+Losowość w walce będzie polegać na losowaniu obrażeń dodanych do bazowej liczby obrażeń zadawanych przez dany atak, np. spell magiczny zadaje 5 + losowo od 1-5 dodatkowych obrażeń. (skala do ustalenia)
+Spelle wyższego poziomu będą dodawały maksymalną wartość losowych obrażen poprzedniego poziomu + swój losowy roll 1-5.
+
+
 Wróg ginie, gdy jego HP spadnie do zera.
 
 Przedmioty aktywne działają natychmiast, broń i pancerz zwiększają statystyki po założeniu (po jednej sztuce w slocie).
