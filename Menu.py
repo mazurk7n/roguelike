@@ -1,4 +1,4 @@
-from Entity import Player, BasicDemon
+from Entity import Entity, Player
 from Map import Map
 import random
 
@@ -56,6 +56,44 @@ def battle(player: Player, enemy):
 
         if command == "q":
             break
+# battle tester
+def test_battle(entity1: Entity, entity2: Entity, simulations: int):
+    entity1_wins = 0
+    entity2_wins = 0
 
+    for _ in range(simulations):
+        entity1.health = entity1.max_health
+        entity2.health = entity2.max_health
+        while True:
+            entity1_action = random.randint(1, 3)
+            entity2_action = random.randint(1, 3)
+            heal = random.randint(0, 1)
+
+            if entity1_action == 1:
+                entity2.health -= entity1.base_damage
+            elif entity1_action == 2 and entity1.spells:
+                entity2.health -= random.choice(entity1.spells).damage
+            elif entity1_action == 3 and entity1.health < entity1.max_health/2 and heal == 1:
+                entity1.health += round(entity1.max_health * 0.3, 0)
+
+            if entity2_action == 1:
+                entity1.health -= entity2.base_damage
+            elif entity2_action == 2 and entity2.spells:
+                entity1.health -= random.choice(entity2.spells).damage
+            elif entity2_action == 3 and entity2.health < entity2.max_health/2 and heal == 1:
+                entity2.health += round(entity2.max_health * 0.3, 0)
+
+            if entity1.health <= 0:
+                entity2_wins += 1
+                break
+            elif entity2.health <= 0:
+                entity1_wins += 1
+                break
         
+    print(f"After {simulations} simulations:")
+    print(f"{entity1.name} wins: {entity1_wins}")
+    print(f"{entity2.name} wins: {entity2_wins}")
+    entity1.health = entity1.max_health
+    entity2.health = entity2.max_health
+
 

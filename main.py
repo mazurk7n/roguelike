@@ -2,7 +2,7 @@ import os
 
 from Entity import BasicDemon, BerserkerDemon, Entity, Player
 from Map import Map
-from Menu import battle
+from Menu import battle, test_battle
 
 with open("map.txt", "r", encoding="utf-8") as file:
     map_file = [line.rstrip("\n\r") for line in file]
@@ -90,6 +90,23 @@ def main():
                 print("Entities: ")
                 for entity in game_map.entities:
                     print(f"Symbol: {entity.symbol}, Position: ({entity.x}, {entity.y})")
+            if command == ("battletest"):
+                entity1_symbol = input("Entity 1 Symbol: ").strip().casefold()
+                entity2_symbol = input("Entity 2 Symbol: ").strip().casefold()
+                entity1 = next(
+                    (e for e in game_map.entities if e.symbol.casefold() == entity1_symbol),
+                    None,
+                )
+                entity2 = next(
+                    (e for e in game_map.entities if e.symbol.casefold() == entity2_symbol),
+                    None,
+                )
+                if entity1 is None or entity2 is None:
+                    print("wrong data")
+                    continue
+                simulations = int(input("Number of simulations: "))
+                test_battle(entity1, entity2, simulations)
+                
         if command in ("q", "quit"):
             break
 
